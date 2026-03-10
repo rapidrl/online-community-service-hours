@@ -33,7 +33,7 @@ Our online community service hours are accepted by:
 ## Benefits of Online Community Service
 
 - Complete hours from home on your own schedule
-- Court-approved and nationally recognized
+- Court-Recognized and nationally recognized
 - Affordable pricing with instant certificate delivery
 - Available 24/7 with no appointments needed
 - Verifiable completion records
